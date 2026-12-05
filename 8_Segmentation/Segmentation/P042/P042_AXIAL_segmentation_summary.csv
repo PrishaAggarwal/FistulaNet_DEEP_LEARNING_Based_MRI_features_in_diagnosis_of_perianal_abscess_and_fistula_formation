@@ -1,0 +1,13 @@
+patient_id,view,slice_index,mask_pixels,mask_percentage,mask_path,overlay_path
+P042,AXIAL,0,215,0.2539210128495843,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_000_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_000_overlay.png
+P042,AXIAL,1,239,0.28226568405139835,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_001_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_001_overlay.png
+P042,AXIAL,2,242,0.28580876795162513,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_002_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_002_overlay.png
+P042,AXIAL,3,241,0.28462773998488283,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_003_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_003_overlay.png
+P042,AXIAL,14,181,0.21376606198034767,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_014_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_014_overlay.png
+P042,AXIAL,15,140,0.16534391534391535,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_015_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_015_overlay.png
+P042,AXIAL,16,149,0.17597316704459562,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_016_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_016_overlay.png
+P042,AXIAL,17,157,0.18542139077853365,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_017_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_017_overlay.png
+P042,AXIAL,18,222,0.26218820861678005,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_018_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_018_overlay.png
+P042,AXIAL,21,201,0.23738662131519275,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_021_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_021_overlay.png
+P042,AXIAL,23,204,0.24092970521541948,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_023_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_023_overlay.png
+P042,AXIAL,25,123,0.14526643990929705,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Masks/P042_AXIAL_slice_025_mask.npy,/content/drive/MyDrive/Fistulanet/Segmentation/P042/Overlays/P042_AXIAL_slice_025_overlay.png
