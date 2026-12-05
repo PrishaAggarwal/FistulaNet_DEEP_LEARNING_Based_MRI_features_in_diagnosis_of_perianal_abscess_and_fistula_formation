@@ -1,0 +1,25 @@
+patient_id,slice_index,number_of_files,filenames
+P003,0,2,P003_AXIAL_slice_00_mask.npy | P003_slice_0.npy
+P003,10,2,P003_AXIAL_slice_10_mask.npy | P003_slice_10.npy
+P003,11,2,P003_AXIAL_slice_11_mask.npy | P003_slice_11.npy
+P003,13,2,P003_AXIAL_slice_13_mask.npy | P003_slice_13.npy
+P003,14,2,P003_AXIAL_slice_14_mask.npy | P003_slice_14.npy
+P003,17,2,P003_AXIAL_slice_17_mask.npy | P003_slice_17.npy
+P003,18,2,P003_AXIAL_slice_18_mask.npy | P003_slice_18.npy
+P003,16,2,P003_AXIAL_slice_16_mask.npy | P003_slice_16.npy
+P003,15,2,P003_AXIAL_slice_15_mask.npy | P003_slice_15.npy
+P003,12,2,P003_AXIAL_slice_12_mask.npy | P003_slice_12.npy
+P003,19,2,P003_AXIAL_slice_19_mask.npy | P003_slice_19.npy
+P003,29,2,P003_AXIAL_slice_29_mask.npy | P003_slice_29.npy
+P007,4,2,P007_AXIAL_slice_04_mask.npy | P007_AXIAL_slice_004_mask.npy
+P007,6,2,P007_AXIAL_slice_06_mask.npy | P007_AXIAL_slice_006_mask.npy
+P007,11,2,P007_AXIAL_slice_11_mask.npy | P007_AXIAL_slice_011_mask.npy
+P007,12,2,P007_AXIAL_slice_12_mask.npy | P007_AXIAL_slice_012_mask.npy
+P007,13,2,P007_AXIAL_slice_13_mask.npy | P007_AXIAL_slice_013_mask.npy
+P007,14,2,P007_AXIAL_slice_14_mask.npy | P007_AXIAL_slice_014_mask.npy
+P007,15,2,P007_AXIAL_slice_15_mask.npy | P007_AXIAL_slice_015_mask.npy
+P007,16,2,P007_AXIAL_slice_16_mask.npy | P007_AXIAL_slice_016_mask.npy
+P007,17,2,P007_AXIAL_slice_17_mask.npy | P007_AXIAL_slice_017_mask.npy
+P007,18,2,P007_AXIAL_slice_18_mask.npy | P007_AXIAL_slice_018_mask.npy
+P007,19,2,P007_AXIAL_slice_19_mask.npy | P007_AXIAL_slice_019_mask.npy
+P007,20,2,P007_AXIAL_slice_20_mask.npy | P007_AXIAL_slice_020_mask.npy

@@ -1,0 +1,12 @@
+Feature,Category,Unit,Calculation,Interpretation,Limitation
+observed_mask_volume_mm3,3D quantitative,mm3,Foreground voxel count multiplied by voxel volume,Volume of annotated foreground voxels,"Sparse annotated volume, not complete anatomical fistula volume"
+total_segmented_area_mm2,2D quantitative,mm2,Sum of annotated cross-sectional mask areas,Cumulative area across annotated slices,Depends on the number and positions of annotated slices
+mean_slice_area_mm2_3D,3D quantitative,mm2,Mean area of non-empty annotated slices,Average annotated cross-sectional area,Based only on annotated non-empty slices
+maximum_slice_area_mm2_3D,3D quantitative,mm2,Maximum annotated cross-sectional area,Largest annotated cross-sectional area,Depends on selected slices and segmentation
+mean_thickness_mm,2D quantitative,mm,Mean of extracted in-plane thickness measurements,Average estimated mask thickness,Depends on the thickness calculation and image geometry
+bounding_box_x_mm,3D spatial,mm,Bounding-box extent along image X,Spatial extent along X,Depends on image orientation and affine geometry
+bounding_box_y_mm,3D spatial,mm,Bounding-box extent along image Y,Spatial extent along Y,Depends on image orientation and affine geometry
+bounding_box_z_mm,3D spatial,mm,Bounding-box extent along image Z,Spatial extent along Z,Depends on slice spacing and annotation coverage
+slice_coverage_percentage_3D,Annotation quality,%,"Annotated MRI slices divided by total MRI slices, multiplied by 100",Percentage of MRI slices with annotation coverage,"Measures annotation coverage, not disease extent"
+minimum_slice_area_mm2,Supplementary,mm2,Minimum non-empty annotated slice area,Smallest annotated cross-sectional area,Sensitive to small masks and annotation variation
+maximum_thickness_mm,Supplementary,mm,Maximum extracted in-plane thickness,Largest estimated mask thickness,Sensitive to local mask shape and geometry
