@@ -1,0 +1,35 @@
+{
+    "patient_id": "P026",
+    "view": "AXIAL",
+    "volume_shape": [
+        384,
+        308,
+        30
+    ],
+    "selected_slice_indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        29
+    ],
+    "number_of_selected_slices": 12,
+    "bounding_box": {
+        "x1": 90,
+        "x2": 110,
+        "y1": 175,
+        "y2": 210
+    },
+    "segmentation_model": "MedSAM",
+    "mask_type": "AI-generated binary segmentation",
+    "clinical_validation_status": "Requires clinical validation",
+    "full_3d_mask_path": "/content/drive/MyDrive/Fistulanet/Segmentation/P026/P026_AXIAL_full_3D_mask.nii.gz",
+    "summary_path": "/content/drive/MyDrive/Fistulanet/Segmentation/P026/P026_AXIAL_segmentation_summary.csv"
+}
