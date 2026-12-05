@@ -1,0 +1,35 @@
+{
+    "patient_id": "P039",
+    "view": "AXIAL",
+    "bounding_box": {
+        "x1": 150,
+        "x2": 185,
+        "y1": 175,
+        "y2": 200
+    },
+    "volume_shape": [
+        384,
+        308,
+        30
+    ],
+    "selected_slice_indices": [
+        0,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        29
+    ],
+    "number_of_selected_slices": 12,
+    "segmentation_model": "MedSAM",
+    "mask_threshold": 0.5,
+    "mask_voxel_count": 3545,
+    "segmentation_status": "COMPLETED",
+    "validation_status": "Requires clinical validation"
+}
