@@ -1,0 +1,41 @@
+{
+    "patient_id": "P007",
+    "view": "AXIAL",
+    "source_volume": "/content/drive/MyDrive/Fistulanet/FistulaNet_Preprocessed/P007/AXIAL/original.nii.gz",
+    "volume_shape": [
+        384,
+        308,
+        30
+    ],
+    "selected_slice_indices": [
+        4,
+        6,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+    ],
+    "bounding_box_original": {
+        "x1": 140,
+        "x2": 180,
+        "y1": 230,
+        "y2": 270
+    },
+    "bounding_box_medsam_1024": [
+        465.4545593261719,
+        613.3333129882812,
+        598.4415283203125,
+        720.0
+    ],
+    "segmentation_model": "MedSAM ViT-B",
+    "mask_threshold": 0.5,
+    "processed_slices": 12,
+    "unselected_slices": "Left as zero in the 3D mask",
+    "mask_status": "AI-generated preliminary segmentation; requires clinical validation"
+}

@@ -1,0 +1,21 @@
+{
+    "patient_id": "P008",
+    "view": "AXIAL",
+    "selected_slice_indices": [
+        3,
+        9,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        21,
+        23,
+        25,
+        26
+    ],
+    "segmented_slice_count": 12,
+    "metadata_source": "Reconstructed from segmentation_summary.csv and verified against 3D mask",
+    "verification": "All 12 slice pixel counts matched"
+}

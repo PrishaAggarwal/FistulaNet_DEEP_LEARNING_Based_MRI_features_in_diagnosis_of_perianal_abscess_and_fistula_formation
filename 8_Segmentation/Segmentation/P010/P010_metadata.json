@@ -1,0 +1,33 @@
+{
+    "patient_id": "P010",
+    "view": "AXIAL",
+    "source_volume": "/content/drive/MyDrive/Fistulanet/FistulaNet_Preprocessed/P010/AXIAL/original.nii.gz",
+    "selected_slice_indices": [
+        0,
+        5,
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        23
+    ],
+    "bounding_box": {
+        "x1": 100,
+        "x2": 120,
+        "y1": 150,
+        "y2": 210
+    },
+    "volume_shape": [
+        384,
+        308,
+        30
+    ],
+    "segmented_slice_count": 12,
+    "model": "MedSAM",
+    "note": "Only preprocessing-selected slices were segmented. Other slices are zero-filled."
+}

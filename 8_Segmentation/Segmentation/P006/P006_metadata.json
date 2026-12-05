@@ -1,0 +1,34 @@
+{
+    "patient_id": "P006",
+    "view": "AXIAL",
+    "source_image": "Original MRI",
+    "selected_slice_indices": [
+        3,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22
+    ],
+    "total_selected_slices": 12,
+    "volume_shape": [
+        384,
+        308,
+        30
+    ],
+    "bounding_box": {
+        "x1": 75,
+        "x2": 120,
+        "y1": 180,
+        "y2": 210
+    },
+    "model": "MedSAM",
+    "mask_type": "Binary",
+    "clinical_validation": "Pending"
+}
