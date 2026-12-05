@@ -1,0 +1,32 @@
+folder,patient,total_files,NPY,NIFTI,PNG,JSON
+Segmentation,P001,27,13,1,12,1
+Segmentation,P002,27,13,1,12,1
+Segmentation,P003,90,44,1,42,2
+Segmentation,P004,63,31,1,30,0
+Segmentation,P005,64,31,1,30,1
+Segmentation,P006,64,31,1,30,1
+Segmentation,P007,56,26,2,25,1
+Segmentation,P008,27,13,1,12,0
+Segmentation,P009,28,13,1,12,1
+Segmentation,P010,28,13,1,12,1
+Segmentation,P011,29,13,1,13,1
+Segmentation,P012,29,13,1,13,1
+Segmentation,P013,28,12,1,13,1
+Segmentation,P014,13,7,0,6,0
+Segmentation,P015,0,0,0,0,0
+Segmentation,P016,0,0,0,0,0
+Segmentation,P017,0,0,0,0,0
+Segmentation,P018,0,0,0,0,0
+Segmentation,P019,0,0,0,0,0
+Segmentation,P020,0,0,0,0,0
+Segmentation,P021,0,0,0,0,0
+Segmentation,P022,0,0,0,0,0
+Segmentation,P023,0,0,0,0,0
+Segmentation,P024,0,0,0,0,0
+Segmentation,P025,0,0,0,0,0
+Segmentation,P026,0,0,0,0,0
+Segmentation,P027,0,0,0,0,0
+Segmentation,P028,0,0,0,0,0
+Segmentation,P029,0,0,0,0,0
+Validated Masks,P001,2,0,1,0,1
+MedSAM Candidates,P001,5,0,1,4,0

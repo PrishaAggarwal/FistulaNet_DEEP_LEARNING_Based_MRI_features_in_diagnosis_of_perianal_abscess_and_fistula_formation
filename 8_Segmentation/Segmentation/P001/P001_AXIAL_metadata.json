@@ -1,0 +1,34 @@
+{
+    "patient_id": "P001",
+    "view": "AXIAL",
+    "source_volume": "/content/drive/MyDrive/Fistulanet/FistulaNet_Preprocessed/P001/AXIAL/original.nii.gz",
+    "bounding_box_original_coordinates": [
+        125,
+        175,
+        150,
+        225
+    ],
+    "selected_slice_indices": [
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21,
+        22
+    ],
+    "original_volume_shape": [
+        384,
+        308,
+        30
+    ],
+    "segmented_slice_count": 12,
+    "mask_voxel_count": 7066,
+    "segmentation_method": "MedSAM box-prompted segmentation",
+    "clinical_validation": "Pending"
+}

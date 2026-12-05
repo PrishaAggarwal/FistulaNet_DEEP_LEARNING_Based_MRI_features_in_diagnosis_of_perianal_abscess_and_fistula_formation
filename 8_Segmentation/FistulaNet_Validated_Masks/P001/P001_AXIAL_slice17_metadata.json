@@ -1,0 +1,8 @@
+{
+  "patient_id": "P001",
+  "view": "AXIAL",
+  "original_slice_index": 17,
+  "review_status": "doctor_validated",
+  "mask_scope": "single_slice_only",
+  "segmentation_method": "MedSAM prompted segmentation"
+}
