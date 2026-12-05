@@ -1,0 +1,20 @@
+{
+    "patient_id": "P003",
+    "view": "AXIAL",
+    "source_image": "Original MRI",
+    "total_slices": 30,
+    "volume_shape": [
+        384,
+        308,
+        30
+    ],
+    "bounding_box": {
+        "x1": 140,
+        "x2": 160,
+        "y1": 180,
+        "y2": 200
+    },
+    "model": "MedSAM",
+    "mask_type": "Binary",
+    "doctor_validation": "Pending"
+}
