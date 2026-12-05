@@ -1,0 +1,24 @@
+case_id,fistula_type,sequence,num_images,subtype,clinical_note
+Case_001,Transsphincteric,Axial Volume T2,4,,
+Case_002,Intersphincteric,Axial Volume T2,4,,
+Case_003,Intersphincteric,Axial Volume T2,4,,
+Case_005,Transsphincteric,Axial Volume T2,4,,
+Case_006,Transsphincteric,Axial Volume T2,4,High,High trans-sphincteric; differential with suprasphincteric
+Case_007,Transsphincteric,Axial T2 FRFSE FatSat,4,Grade 4,Perianal fistula Grade 4 - transsphincteric
+Case_008,Transsphincteric,Axial Volume T2,4,Grade IV,Left-sided trans-sphincteric perianal fistula with perianal collection; recurrence
+Case_009,Suprasphincteric,Axial T2,4,Grade V,Grade V; supralevator extension with horseshoe pocket around rectum
+Case_010,Transsphincteric,Axial T2,4,Grade 3,Complex multiple perianal trans-sphincteric fistulas; Crohn disease; St James Grade 3
+Case_011,Not specified,Axial T2,4,Not specified,Pathologically proven perianal mucinous adenocarcinoma arising from chronic perianal fistula
+Case_012,Transsphincteric,Axial T2,4,High,High transsphincteric perianal fistula with two setons
+Case_013,Intersphincteric,Axial T2,4,Grade II,"Intersphincteric perianal fistula with abscess, Grade II"
+Case_014,,Axial T2,4,,Enhancing tract; granulation tissue; no pus; surgical feedback consistent with MRI
+Case_015,Transsphincteric,Axial Volume T2,4,High / highly complex,Highly complex high transsphincteric fistula with horseshoe intersphincteric abscess and secondary tract
+Case_016,Transsphincteric,Axial T2,4,Two trans-sphincteric tracts,Two small transsphincteric fistulous tracts leading to large presacral abscess cavity with gas
+Case_017,Intersphincteric,Axial T2,4,,Intersphincteric perianal fistula with left perianal abscess and strong enhancement
+Case_018,Transsphincteric,Axial T2,4,,Left-sided transsphincteric fistula; 68 mm tract; no abscess
+Case_019,Transsphincteric; Intersphincteric,Axial T2,4,Mixed / multiple,Right-sided transsphincteric and intersphincteric fistulas; connected tracts
+Case_020,Intersphincteric,Axial T2,4,Grade I / low-type,Grade I low-type intersphincteric fistula; no perianal abscess
+Case_021,Transsphincteric,Axial T2,4,Grade III,Left-sided Grade III transsphincteric fistulous tract; no abscess or side branches
+Case_022,Transsphincteric,Axial T2,4,Grade III,Grade III transsphincteric fistula extending toward ischioanal fossa; no collection
+Case_023,Transsphincteric,Axial T2,4,Grade III,Grade III simple transsphincteric fistula; no collection; wrap-around artefact
+Case_004,Not specified,Axial T2,4,Not specified,Enhancing fistula tract with granulation tissue; no fluid or pus; surgical feedback consistent with MRI
