@@ -1,0 +1,38 @@
+{
+    "patient_id": "P062",
+    "view": "AXIAL",
+    "volume_shape": [
+        336,
+        252,
+        35
+    ],
+    "selected_slice_indices": [
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+    ],
+    "number_of_segmented_slices": 12,
+    "bounding_box_original": [
+        75,
+        150,
+        100,
+        175
+    ],
+    "medsam_input_size": [
+        1024,
+        1024
+    ],
+    "mask_threshold": 0.5,
+    "segmentation_method": "MedSAM bounding-box prompted segmentation",
+    "mask_dtype": "uint8",
+    "clinical_validation": "AI-generated preliminary segmentation; requires clinical validation"
+}
